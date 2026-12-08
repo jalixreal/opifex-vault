@@ -1,0 +1,13 @@
+{
+  "name": "opifex-vault",
+  "version": "1.0.0",
+  "description": "OPİFEX VAULT - AES-256-GCM + scrypt Şifreli Yerel Parola ve 2FA Kasası",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
